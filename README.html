@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>H</title>
+    
+    <!-- 1. THE STYLE (CSS) -->
+    <!-- This makes it look nice -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin-top: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 2. THE STRUCTURE (HTML) -->
+    <!-- This puts items on the page -->
+    <h1 id="main-text">H</h1>
+    <p>H</p>
+    
+    <button onclick="changeText()">Click Me!</button>
+
+    <!-- 3. THE PROGRAMMING (JavaScript) -->
+    <!-- This makes the button work -->
+    <script>
+        function changeText() {
+            let heading = document.getElementById("H");
+            heading.innerHTML = "H!";
+            heading.style.color = "H";
+        }
+    </script>
+
+</body>
+</html>
